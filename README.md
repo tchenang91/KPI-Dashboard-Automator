@@ -15,3 +15,6 @@ python dashboard.py --config config.yaml
 
 ## Technologien
 Python · Pandas · Plotly · SQLAlchemy · PyYAML
+
+## Privacy
+Code hast to be reduce to preserve the client key performance calculator and more.
