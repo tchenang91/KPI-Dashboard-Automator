@@ -1,2 +1,17 @@
-# KPI-Dashboard-Automator
-Python-Tool zur automatischen Generierung von IT-Controlling-Dashboards aus SQL-Datenquellen. Exportiert als interaktive HTML-Reports.
+# 📊 KPI Dashboard Automator
+Automatische Generierung von IT-Controlling-Dashboards aus SQL-Datenquellen mit interaktiven Plotly-Charts.
+
+## Features
+- SQL-Datenbankanbindung (SQL Server, PostgreSQL, MySQL)
+- Automatische KPI-Berechnung
+- Interaktive HTML-Dashboards
+- YAML-Konfiguration
+
+## Installation
+```bash
+pip install -r requirements.txt
+python dashboard.py --config config.yaml
+```
+
+## Technologien
+Python · Pandas · Plotly · SQLAlchemy · PyYAML
